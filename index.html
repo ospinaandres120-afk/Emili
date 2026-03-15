@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Para mi persona favorita</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+    <h1>MI BONITA</h1>
+    <p style="color: rgb(233, 63, 168);">Quiero que sepas que siempre voy a agradecer el tiempo que compartimos. <br>
+       Aunque hoy nuestros caminos sean diferentes, guardo buenos recuerdos <br>
+        de lo que vivimos. Entiendo que la vida sigue y que ahora tienes a otra persona <br>
+         a tu lado, y de corazón te deseo lo mejor, que seas muy feliz y que todo te salga bien. <br>
+          Gracias por haber sido parte de mi vida y por todo lo que aprendí contigo. Cuídate mucho.
+          <br>
+🫶❤️<br>te dejo con tu canción favorita o bueno si aun lo es hace mucho me dijiste que lo era <br> y un pequeño recuerdo que es esa foto que siempre he guardado 💖</p>
+    <button onclick="reproducirMusica()" id="boton-musica">🎵 Reproducir música</button>
+  
+
+  <!-- Imágenes especiales -->
+  <div class="imagenes">
+   <img src="Emili.jpg" alt="Foto especial 2" class="foto";>
+  </div>
+
+
+  <audio id="audio" loop>
+    <source src="musica.mp3.mp3" type="audio/mp3">
+    Tu navegador no soporta audio.
+  </audio>
+
+  <script src="script.js"></script>
+  <script>
+    function reproducirMusica() {
+      const audio = document.getElementById('audio');
+      audio.play();
+      const boton = document.getElementById('boton-musica');
+      boton.disabled = true;
+      boton.innerText = '🎶 Reproduciendo...';
+    }
+  </script>
+</body>
+</html>

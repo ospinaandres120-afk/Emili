@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  background: black;
+  overflow: hidden;
+  color: white;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  text-align: center;
+}
+
+
+h1 {
+text-shadow: 0 0 24px #fffffffd,
+0 0 24px #ff0,
+0 0 36px #0ff,
+0 0 48px #f0f;
+}
+
+p {
+  font-size: 1.9em;
+  color: #ffffff;
+}
+
+#boton-musica {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 1.2em;
+  border: none;
+  border-radius: 8px;
+  background-color: rgb(226, 36, 67);
+  color: black;
+  cursor: pointer;
+  box-shadow: 0 0 10px rgba(184, 74, 92, 0.8);
+}
+
+.imagenes {
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.foto {
+  width: 200px;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(140, 71, 197, 0.5);
+  transition: transform 0.3s ease;
+}
+
+.foto:hover {
+  transform: scale(1.05);
+}
+
+/* Corazones flotantes */
+.heart {
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  background-color: rgb(255, 0, 0);
+  transform: rotate(45deg);
+  animation: float 5s infinite linear;
+}
+
+.heart::before,
+.heart::after {
+  content: "";
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  background-color: rgb(255, 0, 0);
+  border-radius: 50%;
+}
+
+.heart::before {
+  top: -20px;
+  left: 0;
+}
+
+.heart::after {
+  top: 0;
+  left: -20px;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0) rotate(45deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100vh) rotate(45deg);
+    opacity: -20;
+  }
+}
